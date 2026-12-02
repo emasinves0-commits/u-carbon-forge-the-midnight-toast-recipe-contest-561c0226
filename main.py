@@ -18,15 +18,16 @@ import sys
 # pan sets into a shell that shatters, with a visual doneness cue and a
 # rescue step so a first-time cook cannot miss.
 ENTRY = (
-    "Midnight Brûlée Toast. One thick slice of brioche, 1 tablespoon soft "
-    "butter, 2 teaspoons granulated sugar, a pinch of flaky salt. Butter "
-    "both sides edge to edge and press the sugar over one side — the "
-    "butter grips it, so nothing scatters and nothing can seize. Lay it "
-    "sugar-side down in a dry nonstick pan on medium heat; no torch, no "
-    "thermometer. Peek at 60 seconds: amber and bubbling at the edges "
-    "means done, pale means 20 seconds more. Flip 30 seconds, rest 20, "
-    "scatter the salt. Eat it standing at the counter while the caramel "
-    "shell crackles and shatters like thin glass over custardy crumb."
+    "Midnight Brûlée Toast. One thick slice of brioche, 1 tablespoon "
+    "butter, 2 teaspoons sugar, a pinch of flaky salt. Butter both "
+    "sides edge to edge and press the sugar over one side — the butter "
+    "grips it, so nothing scatters and nothing can seize. Lay it "
+    "sugar-side down in a dry nonstick pan on medium heat and watch: "
+    "the sugar melts itself, no torch, no stirring. Peek at 60 "
+    "seconds: amber and bubbling at edges means done, pale means 20 "
+    "seconds more. Flip 30 seconds, rest 20, scatter the salt. Eat it "
+    "at the counter while the caramel shell crackles and shatters "
+    "like thin glass over custardy crumb."
 )
 
 # Gate limits from the contest rules: UTF-8 text, 1-600 characters.
