@@ -1,17 +1,19 @@
-# The Midnight Toast Recipe Contest
+# Midnight Toast — Soy-Caramel Crackle
 
-[![make.fun](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![make.fun](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 [![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/emasinves0-commits/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 [![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/emasinves0-commits/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 
-Entry for the [The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) bounty on make.fun: the most delicious, inventive, beginner-friendly toast recipe on one slice of bread with at most four ordinary pantry ingredients, in at most 600 characters.
+Our entry for [The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) on make.fun: one slice of bread, at most four ordinary pantry ingredients, a recipe a beginner can follow at midnight, in no more than 600 characters.
 
-## Entry
+## The recipe
 
-> Midnight Brûlée Toast. One thick slice of brioche, 1 tablespoon butter, 2 teaspoons sugar, a pinch of flaky salt. Butter both sides edge to edge and press the sugar over one side — the butter grips it, so nothing scatters and nothing can seize. Lay it sugar-side down in a dry nonstick pan on medium heat and watch: the sugar melts itself, no torch, no stirring. Peek at 60 seconds: amber and bubbling at edges means done, pale means 20 seconds more. Flip 30 seconds, rest 20, scatter the salt. Eat it at the counter while the caramel shell crackles and shatters like thin glass over custardy crumb.
+> Midnight Soy-Caramel Crackle Toast. One thick slice of sourdough, 1 tablespoon butter, 2 teaspoons brown sugar, 1 teaspoon soy sauce, 1/2 teaspoon chilli flakes. Butter edge to edge, press sugar and chilli over one side; butter grips every grain. Lay it sugar-side down in a dry nonstick pan on medium — the sugar melts itself, no stirring. Peek at 60 seconds: deep amber and bubbling means done, pale means 20 seconds more. Flip, drizzle the soy over the hot shell so it lacquers and hisses, rest 20 seconds. Bite: shell shatters like thin glass, caramel sweetness, soy salt, slow chilli warmth.
 
-## How it works
+## Running it
 
-`main.py` writes the recipe to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) after checking it against the contest gate (UTF-8, 1-600 characters, non-whitespace) and the brief (one named slice of bread, at most four pantry ingredients, every listed ingredient actually used). The entry is deterministic: the same 599 characters on every run.
+`main.py` checks the recipe against the contest rules (length, the named single slice, every pantry item actually used), then writes it to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (or `/output`). The output is deterministic — the same 596 characters on every run.
 
-The twist is technique, not exotic ingredients: sugar pressed onto buttered brioche melts itself in a dry pan — no torch, no stirring — and sets into a caramel shell that shatters like thin glass over custardy crumb, with a visual doneness cue a first-time cook cannot miss.
+## Why it works
+
+The trick is a self-made caramel shell: brown sugar pressed onto buttered sourdough melts itself in a dry pan, no stirring and no thermometer, and the 60-second peek gives a plain visual cue — deep amber and bubbling means done. A drizzle of soy over the hot shell lacquers it, so the bite shatters like thin glass into caramel sweetness, soy salt, and a slow chilli warmth.
